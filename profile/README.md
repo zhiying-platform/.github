@@ -1,18 +1,18 @@
-<p align="center">
-  <img src="profile/zhiying-logo.png" alt="知映 zhiying" width="420">
+﻿<p align="center">
+  <img src="zhiying-logo.png" alt="知映 zhiying" width="420">
 </p>
 
 # 知映 zhiying-platform
 
 > 视频 → 可检索、可问答、可溯源到时间点的视频知识库
 
-把「收藏夹里吃灰的视频」变成「可检索、可问答、可溯源」的知识资产。输入视频链接（B站 / YouTube / 本地文件），自动完成 **下载 → 语音转写 → 画面识别 → 多模态文案对齐 → 结构化摘要 → 知识库入库**，最终支撑「提问即答、答必溯源到视频时间点」的使用体验。
+把「收藏夹里吃灰的视频」变成「可检索、可问答、可溯源」的知识资产。输入视频链接（B站 / YouTube / 本地文件），自动完成 **下载 → 语音转写 → 画面识别 → 多模态文案对齐 → 结构化摘要 → 知识库入库**，产出 **md 文档 / 知识库 / skill 包**三种形态，最终支撑「提问即答、答必溯源到视频时间点」的使用体验。
 
 ## 项目矩阵
 
 | 仓库 | 内容 | 技术栈 |
 |---|---|---|
-| [zhiying](https://github.com/zhiying-platform/zhiying) | 后端主体：处理管道 + 知识库 + MCP Server + Windows 安装器 | Python / FastAPI / PostgreSQL + pgvector |
+| [zhiying](https://github.com/zhiying-platform/zhiying) | 后端主体：处理管道 + md 文档 / skill 蒸馏 + 知识库 + MCP Server + Windows 安装器 | Python / FastAPI / PostgreSQL + pgvector |
 | [zhiying-web](https://github.com/zhiying-platform/zhiying-web) | Web 前端：任务台 / 知识库 / 问答 / 文档库 | Vue 3 / Vite / Naive UI / TypeScript |
 
 ## 核心特性
