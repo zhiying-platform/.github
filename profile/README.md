@@ -32,6 +32,6 @@
 
 ## 开源协议
 
-[Apache-2.0](https://github.com/zhiying-platform/zhiying/blob/develop/LICENSE)（与 gewu 项目保持一致）。
+[Apache-2.0](https://github.com/zhiying-platform/zhiying/blob/develop/LICENSE)。
 
 二次开发 / 衍生作品须注明源头：保留版权与 NOTICE 声明，修改文件显著标注「已修改」及日期，并说明基于「知映 zhiying」二次开发。详见各仓 [NOTICE](https://github.com/zhiying-platform/zhiying/blob/develop/NOTICE)。
