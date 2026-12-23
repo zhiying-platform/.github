@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="320" viewBox="0 0 1200 320"
+     role="img" aria-labelledby="title desc">
+  <title id="title">核心特性</title>
+  <desc id="desc">知映六大核心特性：多源接入、三级转写降级、VLM 画面识别、时间戳溯源、混合检索知识库、Agent 原生 MCP。</desc>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif; }
+      .brand { font-family: 'Songti SC', 'SimSun', Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="#faf9f7"/>
+  <g transform="translate(56 26)">
+    <rect width="352" height="130" rx="14" fill="#f3efe9" stroke="#d9d2c7" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#d43a2e"/>
+    <text x="46" y="34" class="sans" font-size="20" font-weight="600" fill="#1f1a1a">多源接入</text>
+    <text x="24" y="66" class="sans" font-size="16" fill="#6b7280">B站 / YouTube / 本地文件 / 批量导入</text>
+    <text x="24" y="90" class="sans" font-size="16" fill="#6b7280">断点续传 · 失败片段级重跑</text>
+  </g>
+  <g transform="translate(424 26)">
+    <rect width="352" height="130" rx="14" fill="#f3efe9" stroke="#d9d2c7" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#8a8f98"/>
+    <text x="46" y="34" class="sans" font-size="20" font-weight="600" fill="#1f1a1a">三级转写降级</text>
+    <text x="24" y="66" class="sans" font-size="16" fill="#6b7280">平台字幕 → SenseVoice → Whisper</text>
+    <text x="24" y="90" class="sans" font-size="16" fill="#6b7280">自动降级保底可用</text>
+  </g>
+  <g transform="translate(792 26)">
+    <rect width="352" height="130" rx="14" fill="#f3efe9" stroke="#d9d2c7" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#1f1a1a"/>
+    <text x="46" y="34" class="sans" font-size="20" font-weight="600" fill="#1f1a1a">VLM 画面识别</text>
+    <text x="24" y="66" class="sans" font-size="16" fill="#6b7280">看懂 PPT / 代码 / 图表</text>
+    <text x="24" y="90" class="sans" font-size="16" fill="#6b7280">OCR 屏幕文字 · 精度两档</text>
+  </g>
+  <g transform="translate(56 172)">
+    <rect width="352" height="130" rx="14" fill="#f3efe9" stroke="#d9d2c7" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#d43a2e"/>
+    <text x="46" y="34" class="sans" font-size="20" font-weight="600" fill="#1f1a1a">时间戳溯源</text>
+    <text x="24" y="66" class="sans" font-size="16" fill="#6b7280">答案带引用角标</text>
+    <text x="24" y="90" class="sans" font-size="16" fill="#6b7280">点击跳转原视频对应时间点</text>
+  </g>
+  <g transform="translate(424 172)">
+    <rect width="352" height="130" rx="14" fill="#f3efe9" stroke="#d9d2c7" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#1f1a1a"/>
+    <text x="46" y="34" class="sans" font-size="20" font-weight="600" fill="#1f1a1a">混合检索知识库</text>
+    <text x="24" y="66" class="sans" font-size="16" fill="#6b7280">PostgreSQL + pgvector 向量</text>
+    <text x="24" y="90" class="sans" font-size="16" fill="#6b7280">jieba/tsvector 全文 · 混合排序</text>
+  </g>
+  <g transform="translate(792 172)">
+    <rect width="352" height="130" rx="14" fill="#f3efe9" stroke="#d9d2c7" stroke-width="1"/>
+    <circle cx="28" cy="28" r="5" fill="#d43a2e"/>
+    <text x="46" y="34" class="sans" font-size="20" font-weight="600" fill="#1f1a1a">Agent 原生 MCP</text>
+    <text x="24" y="66" class="sans" font-size="16" fill="#6b7280">5 个工具一条配置接入</text>
+    <text x="24" y="90" class="sans" font-size="16" fill="#6b7280">Claude Code / Codex / OpenClaw</text>
+  </g>
+</svg>
