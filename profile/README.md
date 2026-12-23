@@ -1,5 +1,5 @@
 ﻿<p align="center">
-  <img src="zhiying-logo.png" alt="知映 zhiying" width="420">
+  <img src="./assets/readme/hero.svg" width="100%" alt="知映 zhiying — 视频 → 可检索、可溯源的视频知识库：下载、三级转写、VLM 画面识别、多模态对齐、知识库入库，问答溯源到视频时间点。Apache-2.0 开源，Windows 安装器 / Docker / MCP / CLI 四种使用方式。">
 </p>
 
 # 知映 zhiying-platform
@@ -10,12 +10,20 @@
 
 ## 项目矩阵
 
+<p align="center">
+  <img src="./assets/readme/section-repos.svg" width="100%" alt="zhiying 后端（Python/FastAPI/pgvector，处理管道+知识库+MCP+Windows 安装器）与 zhiying-web 前端（Vue3/Vite/Naive UI，任务台/知识库/问答/文档库）">
+</p>
+
 | 仓库 | 内容 | 技术栈 |
 |---|---|---|
 | [zhiying](https://github.com/zhiying-platform/zhiying) | 后端主体：处理管道 + md 文档 / skill 蒸馏 + 知识库 + MCP Server + Windows 安装器 | Python / FastAPI / PostgreSQL + pgvector |
 | [zhiying-web](https://github.com/zhiying-platform/zhiying-web) | Web 前端：任务台 / 知识库 / 问答 / 文档库 | Vue 3 / Vite / Naive UI / TypeScript |
 
 ## 核心特性
+
+<p align="center">
+  <img src="./assets/readme/section-features.svg" width="100%" alt="六大核心特性：多源接入（B站/YouTube/本地文件/批量导入）、三级转写降级（字幕→SenseVoice→Whisper）、VLM 画面识别（PPT/代码/图表）、时间戳溯源（引用角标跳转原视频）、混合检索知识库（pgvector+全文）、Agent 原生 MCP（一条配置接入）">
+</p>
 
 - 🎬 **多源接入**：B站 / YouTube / 本地文件 / 批量导入；断点续传，失败片段级重跑
 - 🎙️ **三级转写降级**：平台字幕 → SenseVoice → 本地 Whisper，保底可用
